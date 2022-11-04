@@ -1,1 +1,1 @@
-Welcome to the App-Project wiki!
+Welcome to the GUD Day App-Project wiki!
