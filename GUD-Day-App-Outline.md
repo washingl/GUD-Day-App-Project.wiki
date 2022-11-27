@@ -5,7 +5,6 @@ How it works
 i.	The app is built around a constant rotation of phrases, quotes, and compliments that will be displayed to the end-user whenever they open or refresh the app.
 ii.	The app will require the user to completely close the app to prompt a new response. 
 iii.	All responses will be randomly chosen and displayed each time the app is opened. 
-iv.	
 
 
 PROBLEM ADDRESSING
@@ -28,7 +27,10 @@ FUNCTIONALITY
 
 DESIGN
 
- 
+UPDATE:
+Add image to UI for boot-up
+Add fragment 1 and code message display through fragment.
+Working on database tie-in. 
 
 GITHUB README
 https://github.com/washingl/App-Project/tree/main#readme
