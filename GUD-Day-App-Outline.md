@@ -2,7 +2,8 @@ GOOD DAY CREATED BY: LAVASHTI WASHINGTON
 DESCRIPTION
 Gud Day is a personal pick-me-up for people every-time they open it. This app will simply share a complement, positive message, or even a thank you when no one else may be available to do so..
 
-How it works
+How it works:
+
   i.        The app is built around a constant rotation of phrases, quotes, and compliments that will be displayed to the end-user whenever they 
             open or refresh the app.
 
