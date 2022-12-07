@@ -6,9 +6,12 @@ Gud Day is a personal pick-me-up for people every-time they open it. This app wi
 
 How it works
 
-      i.	The app is built around a constant rotation of phrases, quotes, and compliments that will be displayed to the end-user whenever they open or refresh the app.
-     ii.	The app will require the user to completely close the app to prompt a new response. 
-     iii.	All responses will be randomly chosen and displayed each time the app is opened. 
+      i.        The app is built around a constant rotation of phrases, quotes, and compliments that will be displayed to the end-user whenever they 
+                open or refresh the app.
+     ii.        When the user opens the app, it will display the welcome page with a clickable button for the user to press.
+     iii.       Once the button is pressed the screen will shift and display a phrase, quote, or compliment to the user. 
+     iv.	The app will require the user to completely close the app to prompt a new response. 
+     v. 	All responses will be randomly chosen and displayed each time the app is opened. 
 
 
 
