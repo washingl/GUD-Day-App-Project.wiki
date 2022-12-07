@@ -1,4 +1,4 @@
-Android Manifest.xml
+**Android Manifest.xml**
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -29,7 +29,7 @@ Android Manifest.xml
 
 </manifest>
 
-MainActivity.java
+**MainActivity.java**
 package com.example.gudday;
 
 import android.os.Bundle;
@@ -107,7 +107,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 
-fragment_first.xml
+**fragment_first.xml**
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -139,7 +139,7 @@ fragment_first.xml
         app:layout_constraintTop_toBottomOf="@id/textview_first" />
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-FirstFragment.java
+**FirstFragment.java**
 package com.example.gudday;
 
 import android.os.Bundle;
@@ -188,7 +188,7 @@ public class FirstFragment extends Fragment {
 
 }
 
-fragment_second.xml
+**fragment_second.xml**
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -234,7 +234,7 @@ fragment_second.xml
 
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-SecondFragment.java
+**SecondFragment.java**
 package com.example.gudday;
 
 import android.os.Bundle;
