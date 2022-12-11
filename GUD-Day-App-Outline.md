@@ -29,11 +29,10 @@ Front-end – xml coding, android studio
 Back-end – SQL database
 
 FUNCTIONALITY
--	Simple user friendly setup with a warming and positive 
--	Opens to a home page with a tabbed menu for service info, user login, and other features.
--	Includes a search button to open the search form for car service.
--	Include push notifications feature for service reminders and updates
--	Include a customer feedback section
+-	Simple user friendly setup with a warming and positive layout.
+-	When opened, the app will produce a small positive welcome message.
+-       The app will display a clickable button "Enter the Gud" for the user to select.
+-       Once the button is selected, the app will shift to its second fragment and display an image with a positive message. 
 
 DESIGN
 
